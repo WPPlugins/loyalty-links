@@ -2,7 +2,7 @@
 Contributors: giuse
 Tags: links, referrer, external links, link management
 Requires at least: 5.0
-Tested up to: 7.2
+Tested up to: 6.9
 Stable tag: 1.0.1
 Requires PHP: 7.4
 License: GPLv2 or later
