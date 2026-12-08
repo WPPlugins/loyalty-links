@@ -2,8 +2,8 @@
 Contributors: giuse
 Tags: links, referrer, external links, link management
 Requires at least: 5.0
-Tested up to: 6.9
-Stable tag: 1.0.0
+Tested up to: 7.2
+Stable tag: 1.0.1
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -107,6 +107,10 @@ Minimal. The plugin:
 
 
 == Changelog ==
+
+= 1.0.1 =
+* Added "Settings" link on the Plugins page (quick access to Loyalty Links settings)
+* Added "Documentation" link on the Plugins page (configuration guide on WordPress.org)
 
 = 1.0.0 =
 * Initial release
